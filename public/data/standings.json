@@ -2,8 +2,8 @@
   "mode": "live",
   "competition": "La Liga de los Mortales",
   "season": "2026/27",
-  "generatedAt": "2026-12-05T17:11:45+00:00",
-  "latestResultAt": "2026-12-05T13:00:00Z",
+  "generatedAt": "2026-12-06T17:05:24+00:00",
+  "latestResultAt": "2026-12-06T13:00:00Z",
   "excluded": [
     "Real Madrid",
     "FC Barcelona"
@@ -12,21 +12,21 @@
     81,
     86
   ],
-  "completedMatches": 143,
-  "excludedMatches": 29,
-  "includedMatches": 114,
+  "completedMatches": 147,
+  "excludedMatches": 30,
+  "includedMatches": 117,
   "officialTableApproximation": [
     {
       "id": 81,
       "name": "FC Barcelona",
-      "P": 15,
-      "W": 14,
+      "P": 16,
+      "W": 15,
       "D": 0,
       "L": 1,
-      "GF": 58,
-      "GA": 17,
-      "GD": 41,
-      "Pts": 42,
+      "GF": 62,
+      "GA": 18,
+      "GD": 44,
+      "Pts": 45,
       "position": 1
     },
     {
@@ -84,15 +84,28 @@
     {
       "id": 92,
       "name": "Real Sociedad",
-      "P": 15,
+      "P": 16,
       "W": 7,
       "D": 1,
-      "L": 7,
-      "GF": 25,
-      "GA": 31,
-      "GD": -6,
+      "L": 8,
+      "GF": 26,
+      "GA": 34,
+      "GD": -8,
       "Pts": 22,
       "position": 6
+    },
+    {
+      "id": 94,
+      "name": "Villarreal",
+      "P": 15,
+      "W": 6,
+      "D": 3,
+      "L": 6,
+      "GF": 24,
+      "GA": 20,
+      "GD": 4,
+      "Pts": 21,
+      "position": 7
     },
     {
       "id": 263,
@@ -105,7 +118,7 @@
       "GA": 21,
       "GD": 1,
       "Pts": 20,
-      "position": 7
+      "position": 8
     },
     {
       "id": 5335,
@@ -118,7 +131,7 @@
       "GA": 35,
       "GD": -11,
       "Pts": 20,
-      "position": 8
+      "position": 9
     },
     {
       "id": 77,
@@ -131,20 +144,20 @@
       "GA": 15,
       "GD": 4,
       "Pts": 19,
-      "position": 9
+      "position": 10
     },
     {
-      "id": 94,
-      "name": "Villarreal",
-      "P": 14,
+      "id": 79,
+      "name": "Osasuna",
+      "P": 15,
       "W": 5,
-      "D": 3,
+      "D": 4,
       "L": 6,
-      "GF": 21,
-      "GA": 19,
-      "GD": 2,
-      "Pts": 18,
-      "position": 10
+      "GF": 16,
+      "GA": 24,
+      "GD": -8,
+      "Pts": 19,
+      "position": 11
     },
     {
       "id": 560,
@@ -157,7 +170,20 @@
       "GA": 23,
       "GD": -4,
       "Pts": 18,
-      "position": 11
+      "position": 12
+    },
+    {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "P": 14,
+      "W": 5,
+      "D": 3,
+      "L": 6,
+      "GF": 18,
+      "GA": 23,
+      "GD": -5,
+      "Pts": 18,
+      "position": 13
     },
     {
       "id": 80,
@@ -170,44 +196,18 @@
       "GA": 16,
       "GD": 0,
       "Pts": 17,
-      "position": 12
-    },
-    {
-      "id": 79,
-      "name": "Osasuna",
-      "P": 14,
-      "W": 4,
-      "D": 4,
-      "L": 6,
-      "GF": 14,
-      "GA": 24,
-      "GD": -10,
-      "Pts": 16,
-      "position": 13
-    },
-    {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "P": 13,
-      "W": 4,
-      "D": 3,
-      "L": 6,
-      "GF": 16,
-      "GA": 22,
-      "GD": -6,
-      "Pts": 15,
       "position": 14
     },
     {
       "id": 558,
       "name": "Celta Vigo",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 7,
-      "L": 5,
-      "GF": 12,
-      "GA": 14,
-      "GD": -2,
+      "L": 6,
+      "GF": 13,
+      "GA": 18,
+      "GD": -5,
       "Pts": 13,
       "position": 15
     },
@@ -240,26 +240,26 @@
     {
       "id": 88,
       "name": "Levante",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 6,
-      "L": 6,
-      "GF": 18,
-      "GA": 25,
-      "GD": -7,
+      "L": 7,
+      "GF": 19,
+      "GA": 27,
+      "GD": -8,
       "Pts": 12,
       "position": 18
     },
     {
       "id": 285,
       "name": "Elche",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 5,
-      "L": 7,
+      "L": 8,
       "GF": 17,
-      "GA": 24,
-      "GD": -7,
+      "GA": 26,
+      "GD": -9,
       "Pts": 11,
       "position": 19
     },
@@ -326,16 +326,31 @@
     {
       "id": 92,
       "name": "Real Sociedad",
-      "P": 13,
+      "P": 14,
       "W": 7,
       "D": 1,
-      "L": 5,
-      "GF": 24,
-      "GA": 23,
-      "GD": 1,
+      "L": 6,
+      "GF": 25,
+      "GA": 26,
+      "GD": -1,
       "Pts": 22,
       "position": 4,
       "originalPosition": 6,
+      "positionChange": 2
+    },
+    {
+      "id": 94,
+      "name": "Villarreal",
+      "P": 13,
+      "W": 6,
+      "D": 3,
+      "L": 4,
+      "GF": 22,
+      "GA": 16,
+      "GD": 6,
+      "Pts": 21,
+      "position": 5,
+      "originalPosition": 7,
       "positionChange": 2
     },
     {
@@ -349,8 +364,8 @@
       "GA": 25,
       "GD": -3,
       "Pts": 20,
-      "position": 5,
-      "originalPosition": 8,
+      "position": 6,
+      "originalPosition": 9,
       "positionChange": 3
     },
     {
@@ -364,24 +379,39 @@
       "GA": 13,
       "GD": 6,
       "Pts": 19,
-      "position": 6,
-      "originalPosition": 9,
+      "position": 7,
+      "originalPosition": 10,
       "positionChange": 3
     },
     {
-      "id": 94,
-      "name": "Villarreal",
+      "id": 79,
+      "name": "Osasuna",
+      "P": 15,
+      "W": 5,
+      "D": 4,
+      "L": 6,
+      "GF": 16,
+      "GA": 24,
+      "GD": -8,
+      "Pts": 19,
+      "position": 8,
+      "originalPosition": 11,
+      "positionChange": 3
+    },
+    {
+      "id": 87,
+      "name": "Rayo Vallecano",
       "P": 12,
       "W": 5,
       "D": 3,
       "L": 4,
-      "GF": 19,
-      "GA": 15,
-      "GD": 4,
+      "GF": 15,
+      "GA": 14,
+      "GD": 1,
       "Pts": 18,
-      "position": 7,
-      "originalPosition": 10,
-      "positionChange": 3
+      "position": 9,
+      "originalPosition": 13,
+      "positionChange": 4
     },
     {
       "id": 560,
@@ -394,9 +424,9 @@
       "GA": 18,
       "GD": 0,
       "Pts": 18,
-      "position": 8,
-      "originalPosition": 11,
-      "positionChange": 3
+      "position": 10,
+      "originalPosition": 12,
+      "positionChange": 2
     },
     {
       "id": 263,
@@ -409,9 +439,9 @@
       "GA": 14,
       "GD": 5,
       "Pts": 17,
-      "position": 9,
-      "originalPosition": 7,
-      "positionChange": -2
+      "position": 11,
+      "originalPosition": 8,
+      "positionChange": -3
     },
     {
       "id": 80,
@@ -424,36 +454,6 @@
       "GA": 14,
       "GD": 1,
       "Pts": 17,
-      "position": 10,
-      "originalPosition": 12,
-      "positionChange": 2
-    },
-    {
-      "id": 79,
-      "name": "Osasuna",
-      "P": 14,
-      "W": 4,
-      "D": 4,
-      "L": 6,
-      "GF": 14,
-      "GA": 24,
-      "GD": -10,
-      "Pts": 16,
-      "position": 11,
-      "originalPosition": 13,
-      "positionChange": 2
-    },
-    {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "P": 11,
-      "W": 4,
-      "D": 3,
-      "L": 4,
-      "GF": 13,
-      "GA": 13,
-      "GD": 0,
-      "Pts": 15,
       "position": 12,
       "originalPosition": 14,
       "positionChange": 2
@@ -506,13 +506,13 @@
     {
       "id": 88,
       "name": "Levante",
-      "P": 13,
+      "P": 14,
       "W": 2,
       "D": 6,
-      "L": 5,
-      "GF": 16,
-      "GA": 21,
-      "GD": -5,
+      "L": 6,
+      "GF": 17,
+      "GA": 23,
+      "GD": -6,
       "Pts": 12,
       "position": 16,
       "originalPosition": 18,
@@ -521,13 +521,13 @@
     {
       "id": 285,
       "name": "Elche",
-      "P": 12,
+      "P": 13,
       "W": 2,
       "D": 5,
-      "L": 5,
+      "L": 6,
       "GF": 15,
-      "GA": 16,
-      "GD": -1,
+      "GA": 18,
+      "GD": -3,
       "Pts": 11,
       "position": 17,
       "originalPosition": 19,
@@ -555,14 +555,14 @@
     {
       "id": 81,
       "name": "FC Barcelona",
-      "P": 15,
-      "W": 14,
+      "P": 16,
+      "W": 15,
       "D": 0,
       "L": 1,
-      "GF": 58,
-      "GA": 17,
-      "GD": 41,
-      "Pts": 42,
+      "GF": 62,
+      "GA": 18,
+      "GD": 44,
+      "Pts": 45,
       "position": 1
     },
     {
@@ -620,15 +620,28 @@
     {
       "id": 92,
       "name": "Real Sociedad",
-      "P": 15,
+      "P": 16,
       "W": 7,
       "D": 1,
-      "L": 7,
-      "GF": 25,
-      "GA": 31,
-      "GD": -6,
+      "L": 8,
+      "GF": 26,
+      "GA": 34,
+      "GD": -8,
       "Pts": 22,
       "position": 6
+    },
+    {
+      "id": 94,
+      "name": "Villarreal",
+      "P": 15,
+      "W": 6,
+      "D": 3,
+      "L": 6,
+      "GF": 24,
+      "GA": 20,
+      "GD": 4,
+      "Pts": 21,
+      "position": 7
     },
     {
       "id": 263,
@@ -641,7 +654,7 @@
       "GA": 21,
       "GD": 1,
       "Pts": 20,
-      "position": 7
+      "position": 8
     },
     {
       "id": 5335,
@@ -654,7 +667,7 @@
       "GA": 35,
       "GD": -11,
       "Pts": 20,
-      "position": 8
+      "position": 9
     },
     {
       "id": 77,
@@ -667,20 +680,20 @@
       "GA": 15,
       "GD": 4,
       "Pts": 19,
-      "position": 9
+      "position": 10
     },
     {
-      "id": 94,
-      "name": "Villarreal",
-      "P": 14,
+      "id": 79,
+      "name": "Osasuna",
+      "P": 15,
       "W": 5,
-      "D": 3,
+      "D": 4,
       "L": 6,
-      "GF": 21,
-      "GA": 19,
-      "GD": 2,
-      "Pts": 18,
-      "position": 10
+      "GF": 16,
+      "GA": 24,
+      "GD": -8,
+      "Pts": 19,
+      "position": 11
     },
     {
       "id": 560,
@@ -693,7 +706,20 @@
       "GA": 23,
       "GD": -4,
       "Pts": 18,
-      "position": 11
+      "position": 12
+    },
+    {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "P": 14,
+      "W": 5,
+      "D": 3,
+      "L": 6,
+      "GF": 18,
+      "GA": 23,
+      "GD": -5,
+      "Pts": 18,
+      "position": 13
     },
     {
       "id": 80,
@@ -706,44 +732,18 @@
       "GA": 16,
       "GD": 0,
       "Pts": 17,
-      "position": 12
-    },
-    {
-      "id": 79,
-      "name": "Osasuna",
-      "P": 14,
-      "W": 4,
-      "D": 4,
-      "L": 6,
-      "GF": 14,
-      "GA": 24,
-      "GD": -10,
-      "Pts": 16,
-      "position": 13
-    },
-    {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "P": 13,
-      "W": 4,
-      "D": 3,
-      "L": 6,
-      "GF": 16,
-      "GA": 22,
-      "GD": -6,
-      "Pts": 15,
       "position": 14
     },
     {
       "id": 558,
       "name": "Celta Vigo",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 7,
-      "L": 5,
-      "GF": 12,
-      "GA": 14,
-      "GD": -2,
+      "L": 6,
+      "GF": 13,
+      "GA": 18,
+      "GD": -5,
       "Pts": 13,
       "position": 15
     },
@@ -776,26 +776,26 @@
     {
       "id": 88,
       "name": "Levante",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 6,
-      "L": 6,
-      "GF": 18,
-      "GA": 25,
-      "GD": -7,
+      "L": 7,
+      "GF": 19,
+      "GA": 27,
+      "GD": -8,
       "Pts": 12,
       "position": 18
     },
     {
       "id": 285,
       "name": "Elche",
-      "P": 14,
+      "P": 15,
       "W": 2,
       "D": 5,
-      "L": 7,
+      "L": 8,
       "GF": 17,
-      "GA": 24,
-      "GD": -7,
+      "GA": 26,
+      "GD": -9,
       "Pts": 11,
       "position": 19
     },
