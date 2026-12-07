@@ -2,8 +2,8 @@
   "mode": "live",
   "competition": "La Liga de los Mortales",
   "season": "2026/27",
-  "generatedAt": "2026-12-06T17:05:24+00:00",
-  "latestResultAt": "2026-12-06T13:00:00Z",
+  "generatedAt": "2026-12-07T21:50:45+00:00",
+  "latestResultAt": "2026-12-06T20:00:00Z",
   "excluded": [
     "Real Madrid",
     "FC Barcelona"
@@ -12,9 +12,9 @@
     81,
     86
   ],
-  "completedMatches": 147,
-  "excludedMatches": 30,
-  "includedMatches": 117,
+  "completedMatches": 150,
+  "excludedMatches": 31,
+  "includedMatches": 119,
   "officialTableApproximation": [
     {
       "id": 81,
@@ -32,40 +32,40 @@
     {
       "id": 86,
       "name": "Real Madrid",
-      "P": 15,
+      "P": 16,
       "W": 12,
-      "D": 0,
+      "D": 1,
       "L": 3,
-      "GF": 38,
-      "GA": 13,
+      "GF": 39,
+      "GA": 14,
       "GD": 25,
-      "Pts": 36,
+      "Pts": 37,
       "position": 2
     },
     {
       "id": 78,
       "name": "Atlético Madrid",
-      "P": 15,
+      "P": 16,
       "W": 11,
       "D": 1,
-      "L": 3,
-      "GF": 30,
-      "GA": 14,
-      "GD": 16,
+      "L": 4,
+      "GF": 35,
+      "GA": 20,
+      "GD": 15,
       "Pts": 34,
       "position": 3
     },
     {
       "id": 90,
       "name": "Real Betis",
-      "P": 14,
-      "W": 8,
+      "P": 15,
+      "W": 9,
       "D": 3,
       "L": 3,
-      "GF": 21,
-      "GA": 17,
-      "GD": 4,
-      "Pts": 27,
+      "GF": 27,
+      "GA": 22,
+      "GD": 5,
+      "Pts": 30,
       "position": 4
     },
     {
@@ -108,6 +108,19 @@
       "position": 7
     },
     {
+      "id": 77,
+      "name": "Athletic Club",
+      "P": 14,
+      "W": 5,
+      "D": 5,
+      "L": 4,
+      "GF": 20,
+      "GA": 16,
+      "GD": 4,
+      "Pts": 20,
+      "position": 8
+    },
+    {
       "id": 263,
       "name": "Alavés",
       "P": 15,
@@ -118,7 +131,7 @@
       "GA": 21,
       "GD": 1,
       "Pts": 20,
-      "position": 8
+      "position": 9
     },
     {
       "id": 5335,
@@ -131,19 +144,6 @@
       "GA": 35,
       "GD": -11,
       "Pts": 20,
-      "position": 9
-    },
-    {
-      "id": 77,
-      "name": "Athletic Club",
-      "P": 13,
-      "W": 5,
-      "D": 4,
-      "L": 4,
-      "GF": 19,
-      "GA": 15,
-      "GD": 4,
-      "Pts": 19,
       "position": 10
     },
     {
@@ -199,6 +199,19 @@
       "position": 14
     },
     {
+      "id": 95,
+      "name": "Valencia",
+      "P": 15,
+      "W": 4,
+      "D": 4,
+      "L": 7,
+      "GF": 13,
+      "GA": 21,
+      "GD": -8,
+      "Pts": 16,
+      "position": 15
+    },
+    {
       "id": 558,
       "name": "Celta Vigo",
       "P": 15,
@@ -209,31 +222,18 @@
       "GA": 18,
       "GD": -5,
       "Pts": 13,
-      "position": 15
-    },
-    {
-      "id": 95,
-      "name": "Valencia",
-      "P": 14,
-      "W": 3,
-      "D": 4,
-      "L": 7,
-      "GF": 10,
-      "GA": 21,
-      "GD": -11,
-      "Pts": 13,
       "position": 16
     },
     {
       "id": 82,
       "name": "Getafe",
-      "P": 14,
+      "P": 15,
       "W": 3,
       "D": 4,
-      "L": 7,
+      "L": 8,
       "GF": 8,
-      "GA": 21,
-      "GD": -13,
+      "GA": 24,
+      "GD": -16,
       "Pts": 13,
       "position": 17
     },
@@ -281,13 +281,13 @@
     {
       "id": 78,
       "name": "Atlético Madrid",
-      "P": 12,
+      "P": 13,
       "W": 10,
       "D": 1,
-      "L": 1,
-      "GF": 26,
-      "GA": 9,
-      "GD": 17,
+      "L": 2,
+      "GF": 31,
+      "GA": 15,
+      "GD": 16,
       "Pts": 31,
       "position": 1,
       "originalPosition": 3,
@@ -296,14 +296,14 @@
     {
       "id": 90,
       "name": "Real Betis",
-      "P": 12,
-      "W": 7,
+      "P": 13,
+      "W": 8,
       "D": 3,
       "L": 2,
-      "GF": 18,
-      "GA": 12,
-      "GD": 6,
-      "Pts": 24,
+      "GF": 24,
+      "GA": 17,
+      "GD": 7,
+      "Pts": 27,
       "position": 2,
       "originalPosition": 4,
       "positionChange": 2
@@ -365,8 +365,8 @@
       "GD": -3,
       "Pts": 20,
       "position": 6,
-      "originalPosition": 9,
-      "positionChange": 3
+      "originalPosition": 10,
+      "positionChange": 4
     },
     {
       "id": 77,
@@ -380,8 +380,8 @@
       "GD": 6,
       "Pts": 19,
       "position": 7,
-      "originalPosition": 10,
-      "positionChange": 3
+      "originalPosition": 8,
+      "positionChange": 1
     },
     {
       "id": 79,
@@ -440,8 +440,8 @@
       "GD": 5,
       "Pts": 17,
       "position": 11,
-      "originalPosition": 8,
-      "positionChange": -3
+      "originalPosition": 9,
+      "positionChange": -2
     },
     {
       "id": 80,
@@ -459,6 +459,21 @@
       "positionChange": 2
     },
     {
+      "id": 95,
+      "name": "Valencia",
+      "P": 13,
+      "W": 4,
+      "D": 4,
+      "L": 5,
+      "GF": 13,
+      "GA": 13,
+      "GD": 0,
+      "Pts": 16,
+      "position": 13,
+      "originalPosition": 15,
+      "positionChange": 2
+    },
+    {
       "id": 558,
       "name": "Celta Vigo",
       "P": 13,
@@ -469,21 +484,6 @@
       "GA": 12,
       "GD": -1,
       "Pts": 13,
-      "position": 13,
-      "originalPosition": 15,
-      "positionChange": 2
-    },
-    {
-      "id": 95,
-      "name": "Valencia",
-      "P": 12,
-      "W": 3,
-      "D": 4,
-      "L": 5,
-      "GF": 10,
-      "GA": 13,
-      "GD": -3,
-      "Pts": 13,
       "position": 14,
       "originalPosition": 16,
       "positionChange": 2
@@ -491,13 +491,13 @@
     {
       "id": 82,
       "name": "Getafe",
-      "P": 13,
+      "P": 14,
       "W": 3,
       "D": 4,
-      "L": 6,
+      "L": 7,
       "GF": 8,
-      "GA": 18,
-      "GD": -10,
+      "GA": 21,
+      "GD": -13,
       "Pts": 13,
       "position": 15,
       "originalPosition": 17,
@@ -568,40 +568,40 @@
     {
       "id": 86,
       "name": "Real Madrid",
-      "P": 15,
+      "P": 16,
       "W": 12,
-      "D": 0,
+      "D": 1,
       "L": 3,
-      "GF": 38,
-      "GA": 13,
+      "GF": 39,
+      "GA": 14,
       "GD": 25,
-      "Pts": 36,
+      "Pts": 37,
       "position": 2
     },
     {
       "id": 78,
       "name": "Atlético Madrid",
-      "P": 15,
+      "P": 16,
       "W": 11,
       "D": 1,
-      "L": 3,
-      "GF": 30,
-      "GA": 14,
-      "GD": 16,
+      "L": 4,
+      "GF": 35,
+      "GA": 20,
+      "GD": 15,
       "Pts": 34,
       "position": 3
     },
     {
       "id": 90,
       "name": "Real Betis",
-      "P": 14,
-      "W": 8,
+      "P": 15,
+      "W": 9,
       "D": 3,
       "L": 3,
-      "GF": 21,
-      "GA": 17,
-      "GD": 4,
-      "Pts": 27,
+      "GF": 27,
+      "GA": 22,
+      "GD": 5,
+      "Pts": 30,
       "position": 4
     },
     {
@@ -644,6 +644,19 @@
       "position": 7
     },
     {
+      "id": 77,
+      "name": "Athletic Club",
+      "P": 14,
+      "W": 5,
+      "D": 5,
+      "L": 4,
+      "GF": 20,
+      "GA": 16,
+      "GD": 4,
+      "Pts": 20,
+      "position": 8
+    },
+    {
       "id": 263,
       "name": "Alavés",
       "P": 15,
@@ -654,7 +667,7 @@
       "GA": 21,
       "GD": 1,
       "Pts": 20,
-      "position": 8
+      "position": 9
     },
     {
       "id": 5335,
@@ -667,19 +680,6 @@
       "GA": 35,
       "GD": -11,
       "Pts": 20,
-      "position": 9
-    },
-    {
-      "id": 77,
-      "name": "Athletic Club",
-      "P": 13,
-      "W": 5,
-      "D": 4,
-      "L": 4,
-      "GF": 19,
-      "GA": 15,
-      "GD": 4,
-      "Pts": 19,
       "position": 10
     },
     {
@@ -735,6 +735,19 @@
       "position": 14
     },
     {
+      "id": 95,
+      "name": "Valencia",
+      "P": 15,
+      "W": 4,
+      "D": 4,
+      "L": 7,
+      "GF": 13,
+      "GA": 21,
+      "GD": -8,
+      "Pts": 16,
+      "position": 15
+    },
+    {
       "id": 558,
       "name": "Celta Vigo",
       "P": 15,
@@ -745,31 +758,18 @@
       "GA": 18,
       "GD": -5,
       "Pts": 13,
-      "position": 15
-    },
-    {
-      "id": 95,
-      "name": "Valencia",
-      "P": 14,
-      "W": 3,
-      "D": 4,
-      "L": 7,
-      "GF": 10,
-      "GA": 21,
-      "GD": -11,
-      "Pts": 13,
       "position": 16
     },
     {
       "id": 82,
       "name": "Getafe",
-      "P": 14,
+      "P": 15,
       "W": 3,
       "D": 4,
-      "L": 7,
+      "L": 8,
       "GF": 8,
-      "GA": 21,
-      "GD": -13,
+      "GA": 24,
+      "GD": -16,
       "Pts": 13,
       "position": 17
     },
