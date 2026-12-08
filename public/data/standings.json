@@ -2,8 +2,8 @@
   "mode": "live",
   "competition": "La Liga de los Mortales",
   "season": "2026/27",
-  "generatedAt": "2026-12-07T21:50:45+00:00",
-  "latestResultAt": "2026-12-06T20:00:00Z",
+  "generatedAt": "2026-12-08T20:23:14+00:00",
+  "latestResultAt": "2026-12-07T20:00:00Z",
   "excluded": [
     "Real Madrid",
     "FC Barcelona"
@@ -12,9 +12,9 @@
     81,
     86
   ],
-  "completedMatches": 150,
+  "completedMatches": 151,
   "excludedMatches": 31,
-  "includedMatches": 119,
+  "includedMatches": 120,
   "officialTableApproximation": [
     {
       "id": 81,
@@ -71,14 +71,14 @@
     {
       "id": 559,
       "name": "Sevilla FC",
-      "P": 14,
-      "W": 6,
+      "P": 15,
+      "W": 7,
       "D": 4,
       "L": 4,
-      "GF": 22,
-      "GA": 22,
-      "GD": 0,
-      "Pts": 22,
+      "GF": 28,
+      "GA": 23,
+      "GD": 5,
+      "Pts": 25,
       "position": 5
     },
     {
@@ -266,13 +266,13 @@
     {
       "id": 84,
       "name": "Málaga",
-      "P": 14,
+      "P": 15,
       "W": 0,
       "D": 5,
-      "L": 9,
-      "GF": 12,
-      "GA": 28,
-      "GD": -16,
+      "L": 10,
+      "GF": 13,
+      "GA": 34,
+      "GD": -21,
       "Pts": 5,
       "position": 20
     }
@@ -311,14 +311,14 @@
     {
       "id": 559,
       "name": "Sevilla FC",
-      "P": 12,
-      "W": 6,
+      "P": 13,
+      "W": 7,
       "D": 4,
       "L": 2,
-      "GF": 20,
-      "GA": 15,
-      "GD": 5,
-      "Pts": 22,
+      "GF": 26,
+      "GA": 16,
+      "GD": 10,
+      "Pts": 25,
       "position": 3,
       "originalPosition": 5,
       "positionChange": 2
@@ -536,13 +536,13 @@
     {
       "id": 84,
       "name": "Málaga",
-      "P": 13,
+      "P": 14,
       "W": 0,
       "D": 5,
-      "L": 8,
-      "GF": 12,
-      "GA": 24,
-      "GD": -12,
+      "L": 9,
+      "GF": 13,
+      "GA": 30,
+      "GD": -17,
       "Pts": 5,
       "position": 18,
       "originalPosition": 20,
@@ -607,14 +607,14 @@
     {
       "id": 559,
       "name": "Sevilla FC",
-      "P": 14,
-      "W": 6,
+      "P": 15,
+      "W": 7,
       "D": 4,
       "L": 4,
-      "GF": 22,
-      "GA": 22,
-      "GD": 0,
-      "Pts": 22,
+      "GF": 28,
+      "GA": 23,
+      "GD": 5,
+      "Pts": 25,
       "position": 5
     },
     {
@@ -802,13 +802,13 @@
     {
       "id": 84,
       "name": "Málaga",
-      "P": 14,
+      "P": 15,
       "W": 0,
       "D": 5,
-      "L": 9,
-      "GF": 12,
-      "GA": 28,
-      "GD": -16,
+      "L": 10,
+      "GF": 13,
+      "GA": 34,
+      "GD": -21,
       "Pts": 5,
       "position": 20
     }
