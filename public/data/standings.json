@@ -2,8 +2,8 @@
   "mode": "live",
   "competition": "La Liga de los Mortales",
   "season": "2026/27",
-  "generatedAt": "2026-12-08T20:23:14+00:00",
-  "latestResultAt": "2026-12-07T20:00:00Z",
+  "generatedAt": "2026-12-09T23:26:08+00:00",
+  "latestResultAt": "2026-12-09T19:00:00Z",
   "excluded": [
     "Real Madrid",
     "FC Barcelona"
@@ -12,9 +12,9 @@
     81,
     86
   ],
-  "completedMatches": 151,
+  "completedMatches": 152,
   "excludedMatches": 31,
-  "includedMatches": 120,
+  "includedMatches": 121,
   "officialTableApproximation": [
     {
       "id": 81,
@@ -82,6 +82,19 @@
       "position": 5
     },
     {
+      "id": 77,
+      "name": "Athletic Club",
+      "P": 15,
+      "W": 6,
+      "D": 5,
+      "L": 4,
+      "GF": 25,
+      "GA": 16,
+      "GD": 9,
+      "Pts": 23,
+      "position": 6
+    },
+    {
       "id": 92,
       "name": "Real Sociedad",
       "P": 16,
@@ -92,7 +105,7 @@
       "GA": 34,
       "GD": -8,
       "Pts": 22,
-      "position": 6
+      "position": 7
     },
     {
       "id": 94,
@@ -105,19 +118,6 @@
       "GA": 20,
       "GD": 4,
       "Pts": 21,
-      "position": 7
-    },
-    {
-      "id": 77,
-      "name": "Athletic Club",
-      "P": 14,
-      "W": 5,
-      "D": 5,
-      "L": 4,
-      "GF": 20,
-      "GA": 16,
-      "GD": 4,
-      "Pts": 20,
       "position": 8
     },
     {
@@ -175,13 +175,13 @@
     {
       "id": 87,
       "name": "Rayo Vallecano",
-      "P": 14,
+      "P": 15,
       "W": 5,
       "D": 3,
-      "L": 6,
+      "L": 7,
       "GF": 18,
-      "GA": 23,
-      "GD": -5,
+      "GA": 28,
+      "GD": -10,
       "Pts": 18,
       "position": 13
     },
@@ -324,6 +324,21 @@
       "positionChange": 2
     },
     {
+      "id": 77,
+      "name": "Athletic Club",
+      "P": 13,
+      "W": 6,
+      "D": 4,
+      "L": 3,
+      "GF": 24,
+      "GA": 13,
+      "GD": 11,
+      "Pts": 22,
+      "position": 4,
+      "originalPosition": 6,
+      "positionChange": 2
+    },
+    {
       "id": 92,
       "name": "Real Sociedad",
       "P": 14,
@@ -334,8 +349,8 @@
       "GA": 26,
       "GD": -1,
       "Pts": 22,
-      "position": 4,
-      "originalPosition": 6,
+      "position": 5,
+      "originalPosition": 7,
       "positionChange": 2
     },
     {
@@ -349,8 +364,8 @@
       "GA": 16,
       "GD": 6,
       "Pts": 21,
-      "position": 5,
-      "originalPosition": 7,
+      "position": 6,
+      "originalPosition": 8,
       "positionChange": 2
     },
     {
@@ -364,24 +379,9 @@
       "GA": 25,
       "GD": -3,
       "Pts": 20,
-      "position": 6,
-      "originalPosition": 10,
-      "positionChange": 4
-    },
-    {
-      "id": 77,
-      "name": "Athletic Club",
-      "P": 12,
-      "W": 5,
-      "D": 4,
-      "L": 3,
-      "GF": 19,
-      "GA": 13,
-      "GD": 6,
-      "Pts": 19,
       "position": 7,
-      "originalPosition": 8,
-      "positionChange": 1
+      "originalPosition": 10,
+      "positionChange": 3
     },
     {
       "id": 79,
@@ -399,21 +399,6 @@
       "positionChange": 3
     },
     {
-      "id": 87,
-      "name": "Rayo Vallecano",
-      "P": 12,
-      "W": 5,
-      "D": 3,
-      "L": 4,
-      "GF": 15,
-      "GA": 14,
-      "GD": 1,
-      "Pts": 18,
-      "position": 9,
-      "originalPosition": 13,
-      "positionChange": 4
-    },
-    {
       "id": 560,
       "name": "Deportivo La Coruña",
       "P": 14,
@@ -424,9 +409,24 @@
       "GA": 18,
       "GD": 0,
       "Pts": 18,
-      "position": 10,
+      "position": 9,
       "originalPosition": 12,
-      "positionChange": 2
+      "positionChange": 3
+    },
+    {
+      "id": 87,
+      "name": "Rayo Vallecano",
+      "P": 13,
+      "W": 5,
+      "D": 3,
+      "L": 5,
+      "GF": 15,
+      "GA": 19,
+      "GD": -4,
+      "Pts": 18,
+      "position": 10,
+      "originalPosition": 13,
+      "positionChange": 3
     },
     {
       "id": 263,
@@ -618,6 +618,19 @@
       "position": 5
     },
     {
+      "id": 77,
+      "name": "Athletic Club",
+      "P": 15,
+      "W": 6,
+      "D": 5,
+      "L": 4,
+      "GF": 25,
+      "GA": 16,
+      "GD": 9,
+      "Pts": 23,
+      "position": 6
+    },
+    {
       "id": 92,
       "name": "Real Sociedad",
       "P": 16,
@@ -628,7 +641,7 @@
       "GA": 34,
       "GD": -8,
       "Pts": 22,
-      "position": 6
+      "position": 7
     },
     {
       "id": 94,
@@ -641,19 +654,6 @@
       "GA": 20,
       "GD": 4,
       "Pts": 21,
-      "position": 7
-    },
-    {
-      "id": 77,
-      "name": "Athletic Club",
-      "P": 14,
-      "W": 5,
-      "D": 5,
-      "L": 4,
-      "GF": 20,
-      "GA": 16,
-      "GD": 4,
-      "Pts": 20,
       "position": 8
     },
     {
@@ -711,13 +711,13 @@
     {
       "id": 87,
       "name": "Rayo Vallecano",
-      "P": 14,
+      "P": 15,
       "W": 5,
       "D": 3,
-      "L": 6,
+      "L": 7,
       "GF": 18,
-      "GA": 23,
-      "GD": -5,
+      "GA": 28,
+      "GD": -10,
       "Pts": 18,
       "position": 13
     },
