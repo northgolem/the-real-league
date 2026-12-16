@@ -2,7 +2,7 @@
   "competitionCode": "PL",
   "season": "2026/27",
   "source": "football-data.org",
-  "completedMatches": 149,
+  "completedMatches": 150,
   "clubs": [
     {
       "id": 57,
@@ -979,6 +979,12 @@
       66,
       2,
       1
+    ],
+    [
+      322,
+      73,
+      2,
+      0
     ]
   ]
 }
