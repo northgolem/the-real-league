@@ -36,6 +36,7 @@ if(/^\d{4}-\d{2}$/.test(legacy.get('season')||'')) {
 <link rel="alternate" hreflang="en" href="https://usurperleague.com/">
 <link rel="alternate" hreflang="es" href="https://usurperleague.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://usurperleague.com/">
+<link rel="stylesheet" href="/d3/design.css">
 </head>
 <body>
 <header class="site-top"><div class="site-inner">
@@ -51,10 +52,11 @@ if(/^\d{4}-\d{2}$/.test(legacy.get('season')||'')) {
 </div></header>
 <main>
   <section class="hero" aria-labelledby="brand-title">
+    <figure class="d3-terrace"><img src="/d3/terrace-concept.webp" alt="" width="720" height="720" onerror="this.parentElement.hidden=true"><figcaption>Ilustración conceptual generada</figcaption></figure>
     <div class="kicker" id="kicker">RESULTADOS REALES. LIGAS ALTERNATIVAS.</div>
     <h1 class="sr-only" id="brand-title">The Usurper League</h1>
     <div class="logo-wrap">
-      <img class="main-logo" src="/usurper-logo.png" width="1150" height="655" alt="The Usurper League — the crowned football logo" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <img class="main-logo" src="/d3/brand.webp" width="960" height="720" alt="The Usurper League — the crowned football logo" onerror="this.onerror=null;this.src='/usurper-logo.png';this.width=1150;this.height=655;">
       <span class="logo-fallback" hidden>THE USURPER LEAGUE</span>
     </div>
     <div class="crest-rule" aria-hidden="true">✳</div>

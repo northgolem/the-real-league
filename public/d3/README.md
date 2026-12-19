@@ -1,0 +1,2 @@
+# D3 phase 1 — preview assets
+Pending upload: brand.webp (owner-approved mascot), terrace-concept.webp (generated illustration), print-grain.png. The old logo is the fallback until the new file exists. Do not merge before the assets and all browser / regression checks are complete. No calculations, datasets, JavaScript files, canonical URLs, sitemap or tracking changes. Phase 2 (archive, journal, social share assets) remains pending. Owner approved redesign and launch on 16 Dec 2026; preview first.
