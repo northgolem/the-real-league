@@ -307,3 +307,10 @@ tbody tr.champion:hover{background:#ecc9b2}
  .duel-card.alternative :is(.kicker,span){color:#111}
  table{font-size:10pt}thead,thead th{background:#eee;color:#111}
 }
+
+/* Keep the approved masthead visible even on narrow screens. */
+@media(max-width:849px){
+ .page-hero::after{content:"";position:absolute;right:14px;top:12px;width:90px;height:66px;pointer-events:none;background:url('/d3/brand.webp') center/contain no-repeat;mix-blend-mode:multiply;clip-path:polygon(0 2%,30% 0,67% 2%,100% 0,98% 100%,65% 98%,28% 100%,0 98%)}
+ .page-hero>.kicker{max-width:calc(100% - 100px);min-height:26px}
+}
+@media print{.page-hero::after{display:none!important}}
